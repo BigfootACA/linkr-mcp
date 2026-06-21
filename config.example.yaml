@@ -1,0 +1,21 @@
+linkr:
+  api_key: radxa_linkr_XXXXXX
+  host: http://linkr-XXXXXX.local/
+
+model_providers:
+  siliconflow:
+    name: SiliconFlow
+    api: https://api.siliconflow.cn/v1
+    key: sk-XXXXXX
+  deepseek:
+    name: DeepSeek
+    api: https://api.deepseek.com/v1
+    key: sk-XXXXXX
+
+models:
+  ocr:
+    provider: siliconflow
+    model: PaddlePaddle/PaddleOCR-VL-1.5
+  vl:
+    provider: siliconflow
+    model: Qwen/Qwen3-VL-30B-A3B-Instruct
